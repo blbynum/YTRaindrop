@@ -1,0 +1,13 @@
+# Google Takeout exports (personal data)
+Takeout/
+takeout-*.zip
+
+# Generated output
+raindrop-import.html
+
+# Local cache
+.yt2raindrop-cache.tsv
+
+# Editor / tooling
+.claude/
+.DS_Store
