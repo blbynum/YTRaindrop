@@ -10,4 +10,5 @@ raindrop-import.html
 
 # Editor / tooling
 .claude/
+.idea/
 .DS_Store
