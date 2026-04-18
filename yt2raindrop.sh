@@ -39,7 +39,7 @@ command -v curl >/dev/null || die "curl not found on PATH"
 command -v jq >/dev/null || die "jq not found on PATH (install with: brew install jq)"
 
 input=$1
-output=${2:-raindrop-import.html}
+output=${2:-raindrop-import-$(date +%Y%m%dT%H%M%S).html}
 cache_file=.yt2raindrop-cache.tsv
 touch "$cache_file"
 

@@ -3,7 +3,7 @@ Takeout/
 takeout-*.zip
 
 # Generated output
-raindrop-import.html
+raindrop-import*.html
 
 # Local cache
 .yt2raindrop-cache.tsv

@@ -30,4 +30,4 @@ Video metadata is cached in `.yt2raindrop-cache.tsv`, so re-runs are fast.
 
 ## 3. Import into Raindrop
 
-Go to [app.raindrop.io/settings/import](https://app.raindrop.io/settings/import), upload `raindrop-import.html`, and click **Start import**. Raindrop skips duplicates automatically, so re-importing an updated file is safe.
+Go to [app.raindrop.io/settings/import](https://app.raindrop.io/settings/import), upload the generated HTML file, and click **Start import**. Raindrop skips duplicates automatically, so re-importing an updated file is safe.
